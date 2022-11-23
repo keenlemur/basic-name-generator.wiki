@@ -1,5 +1,5 @@
 # 1. About
-This is a basic name generator written in python. It generates a first and last name based on the number of syllables given.
+This is a basic name generator written in Python. It generates a first and last name based on the number of syllables given.
 
 The initial first and last name generated follow a "consonant + vowel" pattern, which we will refer to as "normal".
 
