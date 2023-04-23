@@ -1,6 +1,8 @@
 # 1. About
 This is a basic name generator written in Python. It generates a first and last name based on the number of syllables given.
 
+![](https://github.com/keenlemur/basic-name-generator/blob/main/Images/name-generator-demo.png)
+
 # 2. Vowels and Consonants
 A vowel is one of these letters:
 
